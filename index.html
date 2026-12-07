@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Farol Eventos · Goiânia</title>
+<meta name="claude:search" content="Site de um espaço de eventos com buffet e decoração em Goiânia. Mostra as ocasiões atendidas, fotos da casa, como funciona a festa completa, perguntas frequentes e um montador de festa que gera a mensagem pronta para o WhatsApp. Visual noturno em preto e dourado, com um facho de luz de farol girando no topo.">
+<meta name="description" content="Casa Farol Eventos — festa completa no Jardim América, Goiânia: espaço, buffet e decoração num só lugar. Casamentos, aniversários, 15 anos, infantis, batizados, confraternizações e eventos corporativos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: elegante e acolhedor, convite para celebrar sem trabalho
+   IDEA: um farol — a luz que guia o convidado até a festa pronta
+   PICTURE: arco com a fachada real e um facho dourado girando no céu
+   COLOUR+TYPE: noite #0d0b08, ouro #c9a35a, marfim #f4ede1; Cormorant + Manrope
+   LAYOUT: bandas largas alternando noite e marfim, fotos reais da casa */
+:root{color-scheme:dark;--night:#0d0b08;--night2:#16130e;--gold:#c9a35a;--gold2:#e8cf97;--ivory:#f4ede1;--ink:#1b1712;--mute:#a79c8a;--line:rgba(201,163,90,.28)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--ivory);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,52px)}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{color:var(--gold);font-size:14px;font-weight:700;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--gold);color:#1a140a;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid var(--line)}.btn.ghost:hover{border-color:var(--gold);background:transparent}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:28px;padding:14px max(5vw,18px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(13,11,8,.88);backdrop-filter:blur(12px);border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{white-space:nowrap;font:600 22px/1 "Cormorant Garamond",serif;letter-spacing:.06em}.logo small{display:block;font-size:10px;letter-spacing:.32em;color:var(--gold);margin-top:3px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:#d9cfbf}.nav ul a:hover{color:var(--gold2)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px;white-space:nowrap}
+@media(max-width:900px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:420px){.logo small{display:none}.logo b{font-size:19px}.nav .btn{padding:0 14px;font-size:14px}.nav{gap:12px}}
+</style>
+<nav class="nav" id="nav">
+  <a class="logo" href="#topo" aria-label="Casa Farol Eventos — início">
+    <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0dba6"/><stop offset="1" stop-color="#b48a3e"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="none" stroke="url(#g)" stroke-width="2"/><path d="M42 16a19 19 0 1 0 0 32" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/><path d="M28 50h10l-2-22h-6z" fill="url(#g)"/><path d="M27 28h12l-6-7z" fill="url(#g)"/><path d="M37 24l13-6M37 25l14 0M37 26l13 6" stroke="#f0dba6" stroke-width="2" stroke-linecap="round"/></svg>
+    <span><b>CASA FAROL</b><small>EVENTOS</small></span>
+  </a>
+  <ul><li><a href="#festa">A festa completa</a></li><li><a href="#ocasioes">Ocasiões</a></li><li><a href="#casa">A casa</a></li><li><a href="#montar">Monte sua festa</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+  <a class="btn" href="#montar">Quero minha data</a>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;padding:110px max(5vw,18px) 64px;overflow:hidden;background:radial-gradient(120% 90% at 80% 10%,#2a2114 0%,var(--night) 60%)}
+.beam{position:absolute;top:-40%;right:-30%;width:180%;aspect-ratio:1;pointer-events:none;background:conic-gradient(from 0deg,transparent 0deg,rgba(232,207,151,.16) 10deg,rgba(232,207,151,.05) 24deg,transparent 34deg,transparent 360deg);animation:sweep 14s linear infinite;mask:radial-gradient(circle,#000 0 45%,transparent 70%)}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.hero h1{font-size:clamp(44px,6.6vw,92px);position:relative}
+.hero h1 em{color:var(--gold2)}
+.hero .lead{max-width:540px;margin:24px 0 34px;font-size:clamp(17px,1.5vw,19px);color:#d9cfbf}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stars{display:flex;align-items:center;gap:14px;margin-top:38px;font-size:14px;color:var(--mute)}
+.stars strong{font:600 34px/1 "Cormorant Garamond",serif;color:var(--ivory)}
+.stars span{color:var(--gold);letter-spacing:3px;font-size:15px}
+.arch{position:relative;justify-self:center;width:min(440px,100%)}
+.arch .ph{aspect-ratio:3/4.3;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.8),0 0 0 10px rgba(201,163,90,.06)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translateY(-2%)}}
+.tag{position:absolute;left:-28px;bottom:42px;background:var(--ivory);color:var(--ink);padding:14px 18px;border-radius:14px;font-size:14px;line-height:1.35;box-shadow:0 18px 40px -18px #000}
+.tag b{display:block;font:600 20px "Cormorant Garamond",serif}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);text-align:left;padding-top:96px}.arch{width:min(300px,78%);order:-1}.hero{min-height:auto}.tag{left:auto;right:-10px}}
+</style>
+<header class="hero" id="topo">
+  <div class="beam" aria-hidden="true"></div>
+  <div>
+    <p class="kick rv">Buffet &amp; Eventos · Jardim América, Goiânia</p>
+    <h1 class="rv">Aqui você é <em>convidado</em> da sua própria festa.</h1>
+    <p class="lead rv">Espaço, buffet, mesa posta e decoração num só lugar. A Casa Farol cuida de cada detalhe para você só aproveitar o momento com quem você ama.</p>
+    <div class="ctas rv">
+      <a class="btn" href="#montar">Montar minha festa <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="https://wa.me/5562991732527?text=Ol%C3%A1!%20Quero%20agendar%20uma%20visita%20na%20Casa%20Farol." target="_blank" rel="noopener">Agendar visita</a>
+    </div>
+    <div class="stars rv"><strong>4,9</strong><div><span aria-label="5 estrelas">★★★★★</span><br>32 avaliações no Google</div></div>
+  </div>
+  <div class="arch rv">
+    <div class="ph"><img src="fotos/fachada.jpg" alt="Fachada da Casa Farol Eventos, com o letreiro dourado e o lustre aceso visto pela porta de vidro"></div>
+    <div class="tag"><b>Festa completa</b>espaço + buffet + decoração</div>
+  </div>
+</header>
+
+<style>
+.ivory{background:var(--ivory);color:var(--ink)}
+.ivory .kick{color:#9a7431}
+.eq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto minmax(0,1.2fr);gap:14px;align-items:stretch;margin-top:48px}
+.pill{background:#fff;border:1px solid #e3d6bd;border-radius:22px;padding:26px 22px;position:relative}
+.pill h3{font-size:28px;margin-bottom:8px}.pill p{font-size:15px;color:#5b5143}
+.pill i{position:absolute;right:-17px;top:50%;translate:0 -50%;width:20px;text-align:center;font:500 26px "Cormorant Garamond",serif;color:#9a7431;z-index:1;font-style:normal}
+.eqsign{display:grid;place-items:center;font:500 44px "Cormorant Garamond",serif;color:#9a7431}
+.total{background:var(--night);color:var(--ivory);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;justify-content:center}
+.total h3{font-size:34px;color:var(--gold2)}.total p{color:#cfc4b2;font-size:15px;margin-top:8px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.intro p{font-size:18px;color:#4d4438;max-width:560px}
+@media(max-width:980px){.eq{grid-template-columns:minmax(0,1fr)}.pill i{right:50%;top:auto;bottom:-24px;translate:50% 0}.eqsign{font-size:36px;line-height:1}.intro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ivory" id="festa">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="kick rv">Antes de tudo</p><h2 class="rv">Não é só um salão para alugar. É a festa inteira, pronta.</h2></div>
+      <p class="rv">Você não precisa correr atrás de buffet, louça, decorador e equipe. Na Casa Farol tudo vem junto, combinado num pacote só, pensado para o seu evento.</p>
+    </div>
+    <div class="eq">
+      <div class="pill rv"><h3>Espaço</h3><p>Casa climatizada, ambientes que se transformam e móveis de alto padrão.</p><i>+</i></div>
+      <div class="pill rv"><h3>Buffet</h3><p>Cardápio servido na casa, com mesa posta e todas as louças.</p><i>+</i></div>
+      <div class="pill rv"><h3>Decoração</h3><p>Salão decorado no estilo da sua festa, do floral ao temático.</p></div>
+      <div class="eqsign rv" aria-hidden="true">=</div>
+      <div class="total rv"><h3>Sua festa completa</h3><p>Você chega, recebe seus convidados e aproveita. Os detalhes ficam com a gente.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.occ{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:center}
+.tabs{display:flex;flex-direction:column;gap:4px}
+.tabs button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 4px;border-bottom:1px solid var(--line);font:500 clamp(24px,2.4vw,32px)/1.1 "Cormorant Garamond",serif;color:#8d8270;transition:color .25s,padding .25s}
+.tabs button span{font:14px Manrope,sans-serif;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ivory);padding-left:14px}.tabs button[aria-selected=true] span{color:var(--gold)}
+.tabs button:hover{color:var(--gold2)}.tabs button:focus-visible{outline:2px solid var(--gold2)}
+.stage{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3.6;border:1px solid var(--line);background:var(--night2)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s}
+.stage .cap{position:absolute;inset:auto 0 0;padding:90px 26px 26px;background:linear-gradient(transparent,rgba(13,11,8,.94))}
+.stage h3{font-size:30px;color:var(--gold2)}.stage p{color:#ddd3c3;margin-top:8px;max-width:520px}
+@media(max-width:860px){.occ{grid-template-columns:minmax(0,1fr)}.tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding-bottom:6px}.tabs button{flex:none;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:20px;scroll-snap-align:start}.tabs button span{display:none}.tabs button[aria-selected=true]{padding-left:16px;border-color:var(--gold)}.stage{aspect-ratio:4/4.4}}
+</style>
+<section class="band" id="ocasioes">
+  <div class="wrap">
+    <p class="kick rv">Ocasiões</p>
+    <h2 class="rv">Toda data merece um lugar especial.</h2>
+    <div class="occ">
+      <div class="tabs" role="tablist" aria-label="Tipos de evento" id="tabs"></div>
+      <div class="stage rv" id="stage" role="tabpanel"><img id="stImg" alt=""><div class="cap"><h3 id="stT"></h3><p id="stP"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.casa{background:linear-gradient(var(--night2),var(--night))}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ivory);font-size:20px;cursor:pointer}.arrows button:hover{border-color:var(--gold);color:var(--gold2)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 0 18px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.card{flex:0 0 clamp(250px,28vw,330px);scroll-snap-align:start;margin:0}
+.card .im{aspect-ratio:3/4;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.card:hover img{transform:scale(1.06)}
+.card h3{font-size:25px;margin:16px 0 4px}.card p{font-size:15px;color:var(--mute)}
+</style>
+<section class="band casa" id="casa">
+  <div class="wrap">
+    <div class="head"><div><p class="kick rv">A casa</p><h2 class="rv">Cada canto pensado para receber bem.</h2></div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Foto anterior">←</button><button type="button" id="next" aria-label="Próxima foto">→</button></div></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Fotos da Casa Farol"></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:46px;counter-reset:s}
+.step{border-top:1px solid #d9c9a8;padding-top:22px}
+.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--night);color:var(--gold2);font:600 22px "Cormorant Garamond",serif;margin-bottom:18px}
+.step h3{font-size:26px;margin-bottom:8px}.step p{font-size:15px;color:#5b5143}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ivory" id="como">
+  <div class="wrap">
+    <p class="kick rv">Como funciona</p>
+    <h2 class="rv">Do primeiro “oi” ao último brinde.</h2>
+    <div class="steps">
+      <div class="step rv"><b>1</b><h3>Conversa</h3><p>Você conta a data, o tipo de festa e quantas pessoas quer receber.</p></div>
+      <div class="step rv"><b>2</b><h3>Visita</h3><p>Agende uma visita e conheça os ambientes, a cozinha e a mesa posta de perto.</p></div>
+      <div class="step rv"><b>3</b><h3>Proposta</h3><p>Montamos o pacote com espaço, buffet e decoração no estilo que você sonhou.</p></div>
+      <div class="step rv"><b>4</b><h3>Celebração</h3><p>No dia, a casa está pronta. Você só chega, recebe e aproveita.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.build{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:start}
+.f{display:grid;gap:26px}
+.f label,.f legend{font-weight:700;font-size:15px;display:block;margin-bottom:10px;padding:0}
+.f fieldset{border:0;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{margin:0;font-weight:500;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;cursor:pointer;color:#d9cfbf;transition:.2s}
+.chips input:checked+label{background:var(--gold);color:#1a140a;border-color:var(--gold)}.chips input:focus-visible+label{outline:2px solid var(--gold2);outline-offset:2px}
+.f input[type=text],.f input[type=date]{width:100%;min-height:50px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--night2);color:var(--ivory);font:16px Manrope,sans-serif;color-scheme:dark}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.range{display:flex;align-items:center;gap:16px}.range input{flex:1;accent-color:var(--gold);height:44px}
+.range output{font:600 30px "Cormorant Garamond",serif;color:var(--gold2);min-width:3.4em;text-align:right;white-space:nowrap}
+.msg{position:sticky;top:96px;background:var(--ivory);color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 80px -40px #000}
+.msg h3{font-size:28px;margin-bottom:6px}.msg small{color:#7b6f5d;font-size:13px}
+.bubble{background:#e3f6d6;border-radius:16px 16px 4px 16px;padding:16px 18px;margin:18px 0 22px;font-size:15px;white-space:pre-line;color:#1f2a18;min-height:150px}
+.msg .btn{width:100%;justify-content:center;background:#1f8f4e;color:#fff}.msg .btn:hover{background:#25a85c}
+.copy{all:unset;cursor:pointer;display:block;text-align:center;margin-top:12px;font-size:14px;color:#6b5f4c;text-decoration:underline;min-height:44px;line-height:44px;width:100%}
+@media(max-width:900px){.build{grid-template-columns:minmax(0,1fr)}.msg{position:static}}@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="montar">
+  <div class="wrap">
+    <p class="kick rv">Monte sua festa</p>
+    <h2 class="rv">Conte como você imagina. A gente prepara o resto.</h2>
+    <div class="build">
+      <form class="f" id="form" autocomplete="on">
+        <fieldset><legend>Que festa é essa?</legend><div class="chips" id="cTipo"></div></fieldset>
+        <div><label for="conv">Quantos convidados, mais ou menos?</label><div class="range"><input type="range" id="conv" min="20" max="200" step="10" value="60"><output id="convO" for="conv">60</output></div></div>
+        <fieldset><legend>Qual o clima da decoração?</legend><div class="chips" id="cEst"></div></fieldset>
+        <div class="row2"><div><label for="data">Data desejada</label><input type="date" id="data"></div><div><label for="nome">Seu nome</label><input type="text" id="nome" placeholder="Como podemos te chamar?" autocomplete="given-name"></div></div>
+      </form>
+      <aside class="msg" aria-live="polite">
+        <h3>Sua mensagem está pronta</h3><small>Ela vai direto para o WhatsApp da Casa Farol.</small>
+        <div class="bubble" id="bubble"></div>
+        <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+        <button type="button" class="copy" id="copy">Copiar mensagem</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.score strong{font:500 clamp(80px,10vw,128px)/.9 "Cormorant Garamond",serif;display:block}
+.score span{color:#9a7431;letter-spacing:4px;font-size:20px}.score p{color:#5b5143;margin-top:8px}
+.quotes{display:grid;gap:14px}
+.quotes blockquote{margin:0;background:#fff;border:1px solid #e3d6bd;border-radius:20px;padding:22px 24px;font:500 clamp(21px,2vw,25px)/1.3 "Cormorant Garamond",serif}
+.quotes small{display:block;margin-top:14px;color:#8a7d68;font:13px Manrope,sans-serif}
+@media(max-width:820px){.rev{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ivory" id="avaliacoes">
+  <div class="wrap rev">
+    <div class="score rv"><p class="kick">Quem celebrou aqui</p><strong>4,9</strong><span aria-label="5 estrelas">★★★★★</span><p>32 avaliações no Google</p></div>
+    <div class="quotes">
+      <blockquote class="rv">“A estrutura é linda, a decoração é impecável e a equipe é super atenciosa.”<small>Trecho de avaliação no Google</small></blockquote>
+      <blockquote class="rv">“Ambiente muito agradável, aconchegante, climatizado, a comida estava deliciosa!”<small>Trecho de avaliação no Google</small></blockquote>
+      <blockquote class="rv">“Realizamos a recepção do casamento da minha sobrinha no espaço.”<small>Trecho de avaliação no Google</small></blockquote>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:860px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font:500 clamp(22px,2.2vw,27px)/1.2 "Cormorant Garamond",serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:30px;line-height:.8;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 22px;color:#cfc4b2;max-width:720px}
+</style>
+<section class="band" id="duvidas">
+  <div class="wrap">
+    <p class="kick rv" style="text-align:center">Dúvidas</p>
+    <h2 class="rv" style="text-align:center">Perguntas que sempre chegam.</h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<style>
+.local{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.mapcard{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:5/4;background:#1c1811;border:1px solid var(--line)}
+.mapcard svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:48%;translate:-50% -100%;background:var(--gold);color:#1a140a;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 0 0 10px rgba(201,163,90,.18),0 0 0 26px rgba(201,163,90,.08)}
+.local address{font-style:normal;font-size:19px;margin:20px 0 28px;color:#ddd3c3}
+.local .ctas a{white-space:nowrap}
+@media(max-width:820px){.local{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band casa" id="local">
+  <div class="wrap local">
+    <div>
+      <p class="kick rv">Onde estamos</p>
+      <h2 class="rv">No coração do Jardim América.</h2>
+      <address class="rv">R. C-190, nº 203 — Jardim América<br>Goiânia · GO · 74255-080</address>
+      <div class="ctas rv">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Farol+Eventos+R.+C-190+203+Jardim+Am%C3%A9rica+Goi%C3%A2nia" target="_blank" rel="noopener">Abrir no Maps</a>
+        <a class="btn ghost" href="https://wa.me/5562991732527" target="_blank" rel="noopener">(62) 99173-2527</a>
+      </div>
+    </div>
+    <div class="mapcard rv" aria-label="Mapa ilustrativo do Jardim América">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#3a3122" stroke-width="10" fill="none"><path d="M-20 90L520 140M-20 250L520 300M80-20L40 420M230-20L210 420M380-20L400 420"/></g><g stroke="#2a2418" stroke-width="4"><path d="M-20 170L520 215M150-20L120 420M310-20L300 420M-20 340L520 380"/></g><path d="M230-20L210 420" stroke="#6b5530" stroke-width="10"/><text x="238" y="60" fill="#8d7a55" font-size="13" font-family="Manrope">R. C-190</text></svg>
+      <div class="pin">Casa Farol</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:42px max(5vw,18px) 110px;font-size:14px;color:var(--mute)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+.foot a{color:#d9cfbf;text-decoration:none}.foot a:hover{color:var(--gold2)}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap}
+.wafab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1f8f4e;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.7);animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(31,143,78,.18),0 14px 30px -10px rgba(0,0,0,.7)}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div><strong style="color:var(--ivory);font:600 20px 'Cormorant Garamond',serif;letter-spacing:.06em">CASA FAROL EVENTOS</strong><br>CNPJ 63.925.345/0001-76 · Goiânia, GO</div>
+    <nav aria-label="Redes"><a href="https://www.instagram.com/casafarol.eventos/" target="_blank" rel="noopener">Instagram @casafarol.eventos</a><a href="https://wa.me/5562991732527" target="_blank" rel="noopener">WhatsApp (62) 99173-2527</a></nav>
+    <div>Site por <a href="https://www.instagram.com/joaoguiferr/" target="_blank" rel="noopener">Norte Digital</a></div>
+  </div>
+</footer>
+<a class="wafab" href="https://wa.me/5562991732527?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Casa%20Farol." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.2z"/></svg></a>
+
+<script>
+{
+const WA='5562991732527';
+const OCC=[
+ {t:'Casamentos',s:'mini wedding e recepção',img:'mesa-espelhada',p:'Recepções intimistas, só com quem faz parte da sua história. Mesa espelhada, flores brancas e buffet servido com calma.'},
+ {t:'Aniversários e 15 anos',s:'do jantar à pista',img:'mesa-doces',p:'Mesa de doces assinada, iluminação aconchegante e um salão decorado no clima que você escolher.'},
+ {t:'Festa infantil',s:'temas e espaço kids',img:'festa-infantil',p:'Os pequenos brincam à vontade, os adultos aproveitam sem preocupação. Decoração temática completa.'},
+ {t:'Batizados e bodas',s:'almoços em família',img:'banquete',p:'Mesa longa posta com louça fina para reunir a família inteira num almoço ou jantar especial.'},
+ {t:'Confraternizações',s:'fim de ano e formaturas',img:'salao',p:'Ambientes que se juntam ou se separam conforme o tamanho da turma, com conforto do começo ao fim.'},
+ {t:'Corporativo',s:'imersões, cursos e palestras',img:'detalhe-mesa',p:'Cenário para treinamentos, encontros profissionais e imersões, com coffee e refeições servidos na casa.'}
+];
+const CASA=[
+ ['salao','Ambientes que se transformam','Três salas personalizáveis que se adaptam ao formato do seu evento.'],
+ ['mesa-posta','Mesa posta inclusa','Louças, taças e guardanapos já fazem parte da festa.'],
+ ['buffet','Buffet servido na casa','Cardápio pensado para o seu evento, servido quentinho.'],
+ ['cozinha','Cozinha interna e externa','Estrutura completa para a equipe trabalhar bem nos bastidores.'],
+ ['mesa-doces','Decoração assinada','Do floral clássico ao temático, o salão chega pronto.'],
+ ['decoracao-baloes','Cenários para foto','Painéis, balões e arranjos que rendem as melhores fotos.'],
+ ['mesa-espelhada','Móveis de alto padrão','Mesas espelhadas e cadeiras douradas que elevam a festa.'],
+ ['banquete','Climatizado','Conforto do começo ao fim, faça o calor que fizer lá fora.']
+];
+const FAQ=[
+ ['Vocês alugam só o espaço?','Não. A Casa Farol trabalha com a festa completa: espaço, buffet e decoração no mesmo pacote. É isso que deixa você livre para só aproveitar.'],
+ ['O que vem incluso no pacote?','O espaço climatizado, o buffet, a mesa posta com todas as louças e a decoração do salão. O pacote é montado sob medida para o tipo de festa e o número de convidados.'],
+ ['Dá para escolher o estilo da decoração?','Sim. Você conta o clima que imagina — clássico, floral, moderno ou temático — e a decoração é preparada nesse estilo.'],
+ ['Tem lugar para as crianças?','Tem. A casa tem um canto pensado para os pequenos brincarem à vontade enquanto os adultos aproveitam a festa.'],
+ ['Vocês fazem eventos de empresa?','Sim. Recebemos imersões, cursos, treinamentos, palestras e confraternizações de fim de ano.'],
+ ['Quantos convidados cabem?','Depende do formato do evento e de como os ambientes são montados. Conte quantas pessoas quer receber e preparamos a proposta certa para você.'],
+ ['Como reservo minha data?','Monte sua festa aqui no site e envie a mensagem pelo WhatsApp. A equipe confirma a disponibilidade e agenda sua visita.']
+];
+const TIPOS=['Casamento','Aniversário','15 anos','Infantil','Batizado','Bodas','Confraternização','Corporativo','Outro'];
+const ESTILOS=['Clássico e dourado','Romântico floral','Moderno e clean','Temático','Ainda não sei'];
+const $=s=>document.querySelector(s);
+
+/* ocasiões */
+const tabs=$('#tabs'),stImg=$('#stImg');
+tabs.innerHTML=OCC.map((o,i)=>`<button role="tab" id="tb${i}" aria-selected="${i===0}" data-i="${i}">${o.t}<span>${o.s}</span></button>`).join('');
+function pick(i){const o=OCC[i];[...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));stImg.style.opacity=0;setTimeout(()=>{stImg.src='fotos/'+o.img+'.jpg';stImg.alt=o.t+' na Casa Farol';$('#stT').textContent=o.t;$('#stP').textContent=o.p;stImg.style.opacity=1},220)}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
+tabs.addEventListener('keydown',e=>{const c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();const n=(c+1)%OCC.length;pick(n);tabs.children[n].focus()}if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();const n=(c-1+OCC.length)%OCC.length;pick(n);tabs.children[n].focus()}});
+pick(0);
+
+/* a casa */
+const rail=$('#rail');
+rail.innerHTML=CASA.map(([f,t,p])=>`<figure class="card"><div class="im"><img loading="lazy" src="fotos/${f}.jpg" alt="${t}"></div><h3>${t}</h3><p>${p}</p></figure>`).join('');
+const step=d=>{const w=rail.firstElementChild.getBoundingClientRect().width+18;rail.scrollBy({left:d*w,behavior:'smooth'})};
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* faq */
+$('#faq').innerHTML=FAQ.map(([q,a],i)=>`<details class="rv"${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* montador */
+const chips=(id,arr,name,def)=>$(id).innerHTML=arr.map((v,i)=>`<input type="radio" name="${name}" id="${name}${i}" value="${v}"${v===def?' checked':''}><label for="${name}${i}">${v}</label>`).join('');
+chips('#cTipo',TIPOS,'tipo','Aniversário');chips('#cEst',ESTILOS,'estilo','Clássico e dourado');
+const fmt=d=>{if(!d)return '';const [y,m,dd]=d.split('-');return `${dd}/${m}/${y}`};
+let txt='';
+function build(){
+ const tipo=document.querySelector('input[name=tipo]:checked')?.value||'';
+ const est=document.querySelector('input[name=estilo]:checked')?.value||'';
+ const n=$('#conv').value;const nm=$('#nome').value.trim();const d=fmt($('#data').value);
+ $('#convO').textContent=(n==='200'?'200+':n);
+ txt=`Olá, Casa Farol! ${nm?'Sou '+nm+' e ':''}quero fazer minha festa com vocês ✨\n\n• Evento: ${tipo}\n• Convidados: cerca de ${n==='200'?'200 ou mais':n}\n• Decoração: ${est}\n• Data desejada: ${d||'ainda a definir'}\n\nPodemos conversar sobre o pacote completo e agendar uma visita?`;
+ $('#bubble').textContent=txt;$('#wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
+}
+$('#form').addEventListener('input',build);$('#form').addEventListener('change',build);$('#form').addEventListener('submit',e=>e.preventDefault());
+const today=new Date();$('#data').min=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+build();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('#copy').textContent='Mensagem copiada ✓'}catch(e){$('#copy').textContent='Selecione o texto acima para copiar'}setTimeout(()=>$('#copy').textContent='Copiar mensagem',2600)};
+
+/* nav + revelar ao rolar */
+const nav=$('#nav');const onS=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+}
+</script>
+</body>
+</html>
